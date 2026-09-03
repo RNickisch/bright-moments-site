@@ -99,7 +99,19 @@
   .filters button.active, .filters button:hover{
     background:var(--teal-deep); color:#fff;
   }
-
+.submit-cta{
+  display:flex; justify-content:center; padding:0 16px 6px; background:var(--cream-2);
+}
+.submit-cta a{
+  font-family:'Montserrat', sans-serif; font-size:13px; font-weight:700;
+  letter-spacing:0.5px; color:#fff; background:var(--amber);
+  padding:11px 22px; border-radius:999px; text-decoration:none;
+  box-shadow:0 4px 12px rgba(240,168,87,0.35);
+  transition:transform .15s, box-shadow .15s;
+}
+.submit-cta a:hover{
+  transform:translateY(-1px); box-shadow:0 6px 16px rgba(240,168,87,0.45);
+}
   /* ---- gallery grid ---- */
   main{max-width:1160px; margin:0 auto; padding:40px 20px 80px;}
   .grid{
@@ -191,7 +203,9 @@
   <button data-filter="photo">Photos</button>
   <button data-filter="article">In the News</button>
 </div>
-
+<div class="submit-cta">
+  <a href="/upload">+ Share a Bright Moment</a>
+</div>
 <main>
   <div class="grid" id="grid">
 
