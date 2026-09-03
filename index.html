@@ -148,7 +148,12 @@
     padding:8px 14px; border-radius:999px; text-decoration:none;
   }
   .read-link:hover{background:var(--teal-bright);}
-
+.location-badge{
+  position:absolute; top:10px; left:10px;
+  background:rgba(19,36,55,0.8); color:#fff;
+  font-family:'Montserrat', sans-serif; font-size:10.5px; font-weight:700;
+  padding:4px 10px; border-radius:999px; letter-spacing:0.5px;
+}
   /* ---- footer ---- */
   footer{
     background:var(--navy); color:var(--cream);
@@ -210,7 +215,62 @@
 
       VIDEO CARD: replace VIMEO_ID, TITLE, and DESCRIPTION:
       (Get the Vimeo ID from your video's URL, e.g. vimeo.com/123456789 -> 123456789)
+<div class="card" data-type="article">
+  <div class="media">
+    <svg viewBox="0 0 24 24"><path d="M4 4h13a3 3 0 013 3v13H7a3 3 0 01-3-3V4z"/><path d="M4 4v13a3 3 0 003 3"/><line x1="8" y1="8" x2="14" y2="8"/><line x1="8" y1="12" x2="14" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+    <span class="location-badge">Cincinnati</span>
+  </div>
+  <div class="info">
+    <div class="tag">IN THE NEWS</div>
+    <h3>Their Father's Final Wish Brings Two Brothers Back Together</h3>
+    <p>WCPO followed up with Everett Linton Sr.'s sons after his passing, and learned how grieving their father, whose story we shared here, is helping mend a long standing rift in their family.</p>
+    <a class="read-link" href="https://www.wcpo.com/news/local-news/finding-solutions/im-trying-to-reconcile-us-fathers-legacy-helps-sons-overcome-years-of-family-division" target="_blank" rel="noopener">Read the Story ↗</a>
+  </div>
+</div>
 
+<div class="card" data-type="video">
+  <div class="media">
+    <img src="https://img.youtube.com/vi/bhDNf0zejGs/hqdefault.jpg" alt="Jim Watkins motorcycle parade" loading="lazy">
+    <span class="thumb-play" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="rgba(19,36,55,0.55)"/><polygon points="10,8 17,12 10,16" fill="#fff"/></svg>
+    </span>
+    <span class="play-badge">VIDEO</span>
+    <span class="location-badge">Kansas City</span>
+  </div>
+  <div class="info">
+    <div class="tag">VIDEO</div>
+    <h3>A Motorcycle Parade for a Vietnam Veteran</h3>
+    <p>Jim Watkins, an Army veteran and lifelong Harley rider now on hospice and living with dementia, was honored with a parade of motorcycles outside his Kearney, Missouri home, organized with Oak Pointe and our team.</p>
+    <a class="read-link" href="https://www.kshb.com/news/local-news/vietnam-veteran-battling-dementia-honored-with-motorcycle-parade-in-kearney" target="_blank" rel="noopener">Watch on KSHB ↗</a>
+  </div>
+</div>
+
+<div class="card" data-type="article">
+  <div class="media">
+    <svg viewBox="0 0 24 24"><path d="M4 4h13a3 3 0 013 3v13H7a3 3 0 01-3-3V4z"/><path d="M4 4v13a3 3 0 003 3"/><line x1="8" y1="8" x2="14" y2="8"/><line x1="8" y1="12" x2="14" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+    <span class="location-badge">South Bend</span>
+  </div>
+  <div class="info">
+    <div class="tag">IN THE NEWS</div>
+    <h3>Introducing Our End of Life Doula Team in Michiana</h3>
+    <p>WNDU 16 News Now sat down with our Michiana leadership to talk about the End of Life Doula program now serving families across the South Bend area.</p>
+    <a class="read-link" href="https://www.wndu.com/2025/10/07/new-hospice-care-team-granger-brings-comfort-michiana-families/" target="_blank" rel="noopener">Read the Story ↗</a>
+  </div>
+</div>
+
+<div class="card" data-type="video">
+  <div class="media">
+    <svg viewBox="0 0 24 24"><path d="M4 4h13a3 3 0 013 3v13H7a3 3 0 01-3-3V4z"/><path d="M4 4v13a3 3 0 003 3"/><line x1="8" y1="8" x2="14" y2="8"/><line x1="8" y1="12" x2="14" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+    <span class="play-badge">VIDEO</span>
+    <span class="location-badge">South Bend</span>
+  </div>
+  <div class="info">
+    <div class="tag">VIDEO</div>
+    <h3>Mishawaka Firefighters Answer a Hospice Patient's Party Wish</h3>
+    <p>The Mishawaka Fire Department teamed up with our team to bring a full firehouse celebration, laughs included, to Janet Gilbert, an 89 year old hospice patient with a very specific request.</p>
+    <a class="read-link" href="https://www.wndu.com/2026/08/28/mishawaka-firefighters-bring-spark-89-year-old-womans-wish/" target="_blank" rel="noopener">Watch the Story ↗</a>
+  </div>
+</div>
       <div class="card" data-type="video">
         <div class="media">
           <iframe src="https://player.vimeo.com/video/VIMEO_ID?title=0&byline=0&portrait=0"
